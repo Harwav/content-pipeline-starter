@@ -1,0 +1,8 @@
+.env
+my-business/*
+!my-business/README.md
+ideas/*
+!ideas/.gitkeep
+ads/*
+!ads/.gitkeep
+.DS_Store
