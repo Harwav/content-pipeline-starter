@@ -1,21 +1,21 @@
 # Level 2: real view counts with Apify
 
-Optional. Without it, Idea Scout estimates from what public pages show. With it, Codex pulls real view counts so it can spot standouts (2x an account's usual) and outliers (5x) properly.
+Optional. Without it, Idea Scout estimates from what public pages show. With it, the agent pulls real view counts so it can spot standouts (2x an account's usual) and outliers (5x) properly.
 
-Runs **only in Codex on this computer**, when the owner asks ("scout with numbers"). It does not run in the weekly ChatGPT cloud task, because the key must never go into a cloud prompt.
+Runs **only in the agent on this computer**, when the owner asks ("scout with numbers"). It does not run in the weekly cloud scan, because the key must never go into a cloud prompt.
 
 ## One-time setup (walk the owner through it, one step at a time)
 
 1. Create a free account at **apify.com** (sign in with Google is fine). The free plan includes US$5 of usage a month; this skill spends well under US$1 a week.
 2. In Apify: **Settings → API & Integrations → Personal API tokens → copy** the token.
-3. You (Codex) create the file `.env` in this folder containing one line, `APIFY_TOKEN=`, then open it for the owner with `open -e .env` (TextEdit on Mac). The owner pastes the token after the `=`, saves and closes. **Never ask the owner to paste the token into the chat.**
+3. You (the agent) create the file `.env` in this folder containing one line, `APIFY_TOKEN=`, then open it for the owner in a plain text editor (Mac: `open -e .env` opens TextEdit; Windows: `notepad .env`). The owner pastes the token after the `=`, saves and closes. **Never ask the owner to paste the token into the chat.**
 4. Test: call the limits endpoint below. Say "Apify connected ✅, you have used US$X of US$5 this month." Never show the token.
 
 ## Safety
 
 - Read the token only from `.env` (for example `set -a; . ./.env; set +a` in the same command as the call). Never print it, log it, or write it anywhere else.
 - Send it as a header: `Authorization: Bearer $APIFY_TOKEN`. Never put it in a URL you show.
-- Codex may ask permission to reach the internet: that is expected, the owner clicks Allow.
+- The agent may ask permission to reach the internet: that is expected, the owner clicks Allow.
 - Read-only: these tools only read public posts.
 - Keep the folder private: do not share it, zip it for someone or put it in a shared drive while `.env` is inside. If the key may have leaked, delete it in Apify (Settings → API & Integrations) and make a new one.
 - On the free plan Apify stops at US$5 a month, so a leaked key cannot run up a bill. If the owner ever adds a paid plan, set a monthly usage limit in Apify first.

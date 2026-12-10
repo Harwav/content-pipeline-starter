@@ -27,7 +27,7 @@ Run this when `my-business/profile.md` or `my-business/competitors.md` is missin
 
 - `my-business/profile.md`: offer, buyers, approvers, area, goal, platforms, posts per week, the facts from the website (quoted, with the page link), and a "Not on the website" list of facts still to confirm.
 - `my-business/competitors.md`: a table with name, handles, website, and why they count; a separate table of style references; the keyword list.
-- `my-business/weekly-chatgpt-task.txt`: the weekly cloud prompt (see "Weekly cloud scan"), filled in with their details.
+- `my-business/weekly-scan-prompt.txt`: the weekly cloud prompt (see "Weekly cloud scan"), filled in with their details.
 
 Then say: "Done. Want your first 3 ideas now? 1. Yes  2. Later".
 
@@ -101,11 +101,11 @@ Mark one card 🏆 with one line on why it wins. No two cards use the same forma
 
 ## Weekly cloud scan
 
-The owner's computer may be off, so the weekly scan runs as a **plain ChatGPT scheduled task** (ChatGPT web or phone app, not Codex). It cannot read this folder, so the prompt must carry everything it needs.
+The owner's computer may be off, so the weekly scan runs as a **scheduled prompt in a chat app** (ChatGPT Tasks or Gemini Scheduled actions, on the web or phone), not in this folder. It cannot read this folder, so the prompt must carry everything it needs.
 
 When asked to set it up:
 
-1. Fill in this template from `my-business/` and save it as `my-business/weekly-chatgpt-task.txt`:
+1. Fill in this template from `my-business/` and save it as `my-business/weekly-scan-prompt.txt`:
 
 ```
 Every Monday at 7am (my time zone), do this and send me the result:
@@ -123,11 +123,11 @@ Rules: only links you actually opened. Never invent numbers. Copy the structure 
 ```
 
 2. Show the owner the exact steps, numbered:
-   1. Open ChatGPT on the web or phone (not Codex).
-   2. Start a new chat and paste the whole text from `my-business/weekly-chatgpt-task.txt`.
-   3. If ChatGPT asks, confirm the schedule (Monday 7am). It then appears under **Scheduled** (or **Tasks**) in ChatGPT, where it can be paused or edited.
-   4. On Monday, take the idea you like into this Codex folder: "Turn this idea into a post: <paste>".
-3. Tell them: plain ChatGPT allows a limited number of active scheduled tasks on the Plus plan, and this one uses one slot.
+   1. Open ChatGPT (or Gemini) on the web or phone, as a plain chat, not the coding agent.
+   2. Start a new chat and paste the whole text from `my-business/weekly-scan-prompt.txt`.
+   3. If it asks, confirm the schedule (Monday 7am). In ChatGPT it then appears under **Scheduled** (or **Tasks**); in Gemini under **Scheduled actions**. It can be paused or edited there.
+   4. On Monday, take the idea you like into this folder in your agent: "Turn this idea into a post: <paste>".
+3. Tell them: chat apps allow a limited number of active scheduled prompts on paid plans, and this one uses one slot. If their chat app cannot schedule, they can paste the prompt by hand on Monday mornings.
 
 ---
 

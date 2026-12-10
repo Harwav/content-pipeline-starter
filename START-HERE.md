@@ -1,26 +1,36 @@
 # Start here
 
-Your social media content pipeline, run by Codex. About 20 minutes the first time.
+Your social media content pipeline, run by your AI agent (Codex, Claude, Cursor, Gemini or similar). About 20 minutes the first time.
 
 ```
  🔭 Find ideas  →  👆 You pick one  →  🎯 Make the post or ad  →  ✅ You approve  →  📅 You post
 ```
 
-Everything Codex makes is a **draft**. Nothing is posted, sent or paid for without you.
+Everything your agent makes is a **draft**. Nothing is posted, sent or paid for without you.
 
 ---
 
 ## 1. Put the folder on your computer (2 min)
 
-1. On the GitHub page, click the green **Code** button, then **Download ZIP**.
-2. Double-click the zip in Downloads to unzip it. Rename the folder to `content-pipeline` and move it to **Documents**.
+**Easiest:** in your AI agent, paste:
 
-## 2. Open it in Codex (2 min)
+```
+Set up https://github.com/Harwav/content-pipeline-starter for me.
+```
 
-1. Open the **ChatGPT desktop app** and switch to **Codex** (top left).
-2. Create a **new project**, choose the `content-pipeline` folder, and click **Trust** when asked.
+It downloads the kit into `Documents/content-pipeline` and tells you when it's ready.
 
-Codex now reads `AGENTS.md`, the standing instructions for this folder, every time. You never need to attach files.
+**Or by hand:** on the GitHub page, click the green **Code** button, then **Download ZIP**. Double-click the zip in Downloads to unzip it. Rename the folder to `content-pipeline` and move it to **Documents**.
+
+## 2. Open the folder in your agent (2 min)
+
+| Your agent | How |
+|---|---|
+| **Codex** (in the ChatGPT desktop app) | Switch to **Codex** (top left), create a **new project**, choose `content-pipeline`, click **Trust** |
+| **Claude** (Claude desktop app or Claude Code) | Open **Code**, choose the `content-pipeline` folder |
+| **Cursor, Gemini CLI, GitHub Copilot and others** | Open the `content-pipeline` folder as your project or workspace |
+
+Your agent now reads `AGENTS.md`, the standing instructions for this folder, every time. You never need to attach files.
 
 ## 3. Let it interview you (10 min)
 
@@ -34,7 +44,7 @@ It reads your website first, then asks short pick-a-number questions: who buys, 
 
 ## 4. Get your first ideas (5 min)
 
-Start a **new chat** in the same project and paste:
+Start a **new chat** in the same folder and paste:
 
 ```
 Find me 3 content ideas.
@@ -68,7 +78,7 @@ Check this as a stranger would.
 Set up my weekly scan.
 ```
 
-Codex writes a ready-made prompt with your details and shows you where to paste it: in **plain ChatGPT** (web or phone), which runs it in the cloud every Monday at 7am and sends the ideas to your phone, just like a scheduled tender update.
+Your agent writes a ready-made prompt with your details and shows you where to paste it: in a chat app that runs prompts on a schedule (ChatGPT or Gemini, on the web or your phone). It runs in the cloud every Monday at 7am and sends the ideas to your phone, just like a scheduled tender update.
 
 ## 7. Optional: real view counts (Level 2)
 
@@ -76,7 +86,7 @@ Codex writes a ready-made prompt with your details and shows you where to paste 
 Scout with numbers.
 ```
 
-Codex walks you through a free Apify account and saves your key in a hidden file on your computer. It then counts real views so it can spot posts that did 2x or 5x better than normal. This runs only when you ask, with your computer on.
+Your agent walks you through a free Apify account and saves your key in a hidden file on your computer. It then counts real views so it can spot posts that did 2x or 5x better than normal. This runs only when you ask, with your computer on.
 
 ## Keep it fresh
 
@@ -84,13 +94,13 @@ Codex walks you through a free Apify account and saves your key in a hidden file
 Update my skills.
 ```
 
-Downloads the newest version of these skills. Your business notes, ideas, ads and key stay as they are.
+Shows you what changed in the newest version and updates only after your yes. Your business notes, ideas, ads and key stay as they are.
 
 ---
 
 ## Tips
 
-- **One job per chat.** Ideas in one chat, ads in another. Long chats make Codex forgetful.
-- **Pop-ups are normal.** Codex asks before saving a file or going online. Click Allow.
+- **One job per chat.** Ideas in one chat, ads in another. Long chats make agents forgetful.
+- **Pop-ups are normal.** Your agent asks before saving a file or going online. Click Allow.
 - **Make it yours.** Tell it "always write shorter", "never use emojis", "add our club colours". It can save that in `AGENTS.md` for next time.
-- **Stuck?** Ask Codex: "Explain what you just did in plain words."
+- **Stuck?** Ask: "Explain what you just did in plain words."
