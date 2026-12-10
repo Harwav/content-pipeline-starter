@@ -15,12 +15,17 @@ A free Codex folder that helps a small business find social media content ideas 
 ## How it works
 
 ```
- Every Monday 7am (ChatGPT, in the cloud)       When you sit down (Codex, on your computer)
- ┌────────────────────────────┐   ideas       ┌───────────────────────────────────────┐
- │ Weekly scan: competitors,  │ ───────────►  │ Pick an idea → ad or post drafts       │
- │ trends, complaints         │  your phone   │ reads your business notes              │
- └────────────────────────────┘               │ optional: real view counts (Apify)     │
-                                              └───────────────────────────────────────┘
+ 1. Every Monday 7am  (ChatGPT, in the cloud, computer can be off)
+    Weekly scan: competitors, trends, buyer complaints
+        |
+        |  up to 3 ideas, on your phone
+        v
+ 2. When you sit down  (Codex, on your computer)
+    Pick an idea -> post or ad drafts, using your business notes
+    Optional: real view counts (Apify)
+        |
+        v
+ 3. You approve and post
 ```
 
 ## Folder map
