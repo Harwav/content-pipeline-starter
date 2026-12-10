@@ -1,6 +1,6 @@
 # Content Pipeline Starter
 
-**Version 0.1.0** · [Changelog](CHANGELOG.md)
+**Version 0.1.1** · [Changelog](CHANGELOG.md)
 
 A free folder of AI agent skills that helps a small business find social media content ideas and turn them into posts and Meta ads. Works with any AI agent that can read and save files in a folder: Codex, Claude, Cursor, Gemini CLI, GitHub Copilot and others. Open the folder and go: no project setup, no attaching files.
 

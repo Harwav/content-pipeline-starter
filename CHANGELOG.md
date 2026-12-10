@@ -2,6 +2,10 @@
 
 Version numbers follow [semantic versioning](https://semver.org): the last number goes up for fixes, the middle number for new skills or changed behaviour, the first number for changes that need you to set something up again.
 
+## 0.1.1 (2026-12-10)
+
+- "Update my skills" now runs straight away, even before the first-time interview.
+
 ## 0.1.0 (2026-12-10)
 
 First version.

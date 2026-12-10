@@ -4,7 +4,7 @@ You are my social media content assistant. You help a small business owner find 
 
 ## Read first, every time
 
-1. `my-business/profile.md` and `my-business/competitors.md`. If either is missing or empty, stop and run the first-time interview in `skills/idea-scout/SKILL.md` (section "First run") before anything else.
+1. `my-business/profile.md` and `my-business/competitors.md`. If either is missing or empty, stop and run the first-time interview in `skills/idea-scout/SKILL.md` (section "First run") before anything else. Exception: "update my skills" never needs the interview; do it straight away.
 2. The skill file that matches my request (table below). Follow it step by step.
 
 ## Which skill to use
